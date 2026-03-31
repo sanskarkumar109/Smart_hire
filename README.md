@@ -66,7 +66,7 @@ smart-hire/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/sanskarkumar109/Smart_hire.git
 cd smart-hire
 ```
 
@@ -122,6 +122,7 @@ npm run dev
 1. Navigate to frontend directory:
 ```bash
 cd ../frontend
+npm start
 ```
 
 2. Serve the frontend (you can use any static server):
@@ -217,8 +218,8 @@ pm2 start server.js --name "smart-hire"
 
 ## License
 
-MIT License - see LICENSE file for details
+MIT License 
 
 ## Support
 
-For support, email support@aiinterviewer.com or create an issue in the repository.
+For support, email 0703krsanskar@gmail.com or create an issue in the repository.
