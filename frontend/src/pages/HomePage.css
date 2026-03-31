@@ -1,0 +1,142 @@
+.post-login-home {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.welcome-section {
+  background: linear-gradient(135deg, #243b55 0%, #2f80ed 100%);
+  color: #fff;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 24px rgba(23, 36, 52, 0.25);
+}
+
+.welcome-section h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.welcome-section p {
+  margin: 0;
+  font-size: 1rem;
+  opacity: 0.95;
+}
+
+.quick-actions {
+  margin-top: 1.2rem;
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.quick-action {
+  text-decoration: none;
+  padding: 0.7rem 1.1rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.quick-action.primary {
+  background: #1f2937;
+  color: #fff;
+}
+
+.quick-action.secondary {
+  background: rgba(255, 255, 255, 0.92);
+  color: #1f2937;
+}
+
+.courses-section {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.2rem;
+}
+
+.section-head h2 {
+  margin: 0;
+  color: #172c45;
+}
+
+.section-head p {
+  margin: 0.4rem 0 1rem;
+  color: #5a6778;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.course-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(16, 24, 40, 0.06);
+}
+
+.thumb-link {
+  display: block;
+  line-height: 0;
+}
+
+.course-thumb {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+
+.course-content {
+  padding: 0.9rem;
+}
+
+.course-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: #3b82f6;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.course-content h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.35;
+  color: #16283d;
+}
+
+.course-channel {
+  margin: 0.6rem 0;
+  font-size: 0.9rem;
+  color: #5a6778;
+}
+
+.watch-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  background: #dc2626;
+  padding: 0.45rem 0.8rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .post-login-home {
+    padding: 1rem;
+  }
+
+  .welcome-section {
+    padding: 1.4rem;
+  }
+
+  .course-thumb {
+    height: 190px;
+  }
+}
